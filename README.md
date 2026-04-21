@@ -81,23 +81,6 @@ Two scheduling models are implemented:
 4. Run simulations with different workloads
 5. Collect and compare results
 
----
-
-## Project Structure
-
-src/
-├── vm_scheduling/
-├── container_scheduling/
-├── models/
-└── utils/
-results/
-graphs/
-README.md
-report/
-
-
----
-
 ## How to Run
 
 1. Clone the repository: git clone https://github.com/Captain-Piyush/Cloudsim-master.git
